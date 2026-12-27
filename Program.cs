@@ -4,6 +4,7 @@ using EF4.Data;
 
 namespace EF4
 {
+    //Assignment
     internal class Program
     {
         static void Main(string[] args)
